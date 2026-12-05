@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Richard Markus Bwanasom — Computer Science graduate, software developer and creative designer.">
+<meta property="og:title" content="Richard Markus Bwanasom | BWANA-TECH Portfolio">
+<meta property="og:description" content="Explore my projects, skills and professional experience.">
+<meta property="og:image" content="images/richard-markus.jpg">
+<meta name="theme-color" content="#0b1020">
+<title>Richard Markus Bwanasom | Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2d;--panel2:#172238;--text:#eef3ff;--muted:#a9b5ca;--accent:#65e0c2;--accent2:#83a7ff;--line:rgba(255,255,255,.12);--shadow:0 18px 50px rgba(0,0,0,.25)}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 85% 5%,rgba(101,224,194,.10),transparent 25%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.container{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:850;letter-spacing:.08em;font-size:1.05rem}.brand span{color:var(--accent)}
+nav{display:flex;gap:20px;align-items:center}nav a{font-size:.9rem;color:var(--muted)}nav a:hover{color:var(--accent)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 12px;border-radius:9px}
+.hero{padding:100px 0 85px;display:grid;grid-template-columns:1.35fr .65fr;gap:55px;align-items:center;min-height:590px}
+.eyebrow{color:var(--accent);font-weight:750;letter-spacing:.16em;text-transform:uppercase;font-size:.76rem}
+h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.05;letter-spacing:-.055em;margin:17px 0 22px}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{font-size:1.12rem;color:var(--muted);max-width:680px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;font-weight:750;border:1px solid var(--line);transition:.2s}
+.btn.primary{background:var(--accent);color:#07151a;border-color:var(--accent)}.btn:hover{transform:translateY(-3px)}
+.profile-card{background:linear-gradient(145deg,#1b2a42,#11192a);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:var(--shadow);text-align:center;overflow:hidden}
+.avatar{width:100%;height:340px;margin:0 auto 20px;border-radius:17px;display:block;object-fit:cover;object-position:center 28%;border:1px solid rgba(255,255,255,.16);box-shadow:0 12px 35px rgba(0,0,0,.24)}
+.profile-card h2{margin:0;font-size:1.35rem}.profile-card p{color:var(--muted);margin:6px 0 18px}
+.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.pill{font-size:.76rem;padding:6px 10px;border:1px solid var(--line);border-radius:30px;color:var(--muted)}
+section{padding:76px 0;border-top:1px solid var(--line)}
+.section-head{margin-bottom:32px}.section-head .eyebrow{margin-bottom:8px}.section-head h2{font-size:clamp(2rem,4vw,2.8rem);line-height:1.15;margin:0;letter-spacing:-.035em}
+.section-head p{color:var(--muted);max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:23px}
+.card h3{margin:0 0 9px;font-size:1.12rem}.card p{margin:0;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}.tag{background:rgba(101,224,194,.09);color:var(--accent);padding:5px 9px;border-radius:7px;font-size:.78rem}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:13px}.skill strong{display:block;margin-bottom:5px}.skill span{font-size:.9rem;color:var(--muted)}
+.timeline{display:grid;gap:15px}.role{border-left:2px solid var(--accent);padding:5px 0 7px 20px}.role .date{font-size:.8rem;color:var(--accent);font-weight:750}.role h3{margin:4px 0}.role p{margin:0;color:var(--muted)}
+.contact-box{padding:32px;border-radius:20px;background:linear-gradient(120deg,rgba(101,224,194,.12),rgba(131,167,255,.12));border:1px solid var(--line)}
+.contact-box p{color:var(--muted)}.contact-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.contact-detail{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;color:var(--muted);font-size:.94rem}.contact-detail a{color:var(--accent)}.social-note{font-size:.9rem;color:var(--muted);margin-top:16px}
+footer{padding:28px 0;color:var(--muted);font-size:.86rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.note{font-size:.82rem;color:#9aa8bf;margin-top:16px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:70px 0;gap:35px}.profile-card{max-width:420px}.skills{grid-template-columns:repeat(2,1fr)}nav{display:none;position:absolute;top:72px;left:0;right:0;background:#10182a;padding:18px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}}
+@media(max-width:560px){.grid,.skills{grid-template-columns:1fr}.hero{min-height:auto}.profile-card{padding:24px}section{padding:58px 0}.nav{height:65px}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#home">BWANA<span>TECH</span></a>
+<button class="menu" id="menuBtn" aria-label="Open navigation">Menu</button>
+<nav id="navLinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<div class="container hero" id="home">
+<div>
+<div class="eyebrow">Personal portfolio · Bwana-Tech</div>
+<h1>Richard Markus<br><em>Bwanasom.</em></h1>
+<p class="lead">Software developer, creative designer and technology enthusiast passionate about building useful digital solutions, creating visual content and helping people through technology.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work</a><a class="btn" href="#contact">Contact me</a></div>
+<p class="note">Open to opportunities in software development, IT support, creative design, customer service and related roles.</p>
+</div>
+<aside class="profile-card">
+<img class="avatar" src="images/richard-markus.jpg" alt="Professional portrait of Richard Markus Bwanasom">
+<h2>Richard Markus Bwanasom</h2>
+<p>B.Sc. Computer Science</p>
+<div class="pills"><span class="pill">Software & Web</span><span class="pill">Graphic Design</span><span class="pill">Video Editing</span><span class="pill">IT Support</span></div>
+</aside>
+</div>
+
+<section id="about"><div class="container">
+<div class="section-head"><div class="eyebrow">01 / About</div><h2>Technology meets creativity.</h2></div>
+<p class="lead">I am a Computer Science graduate of Adamawa State University, Mubi, with practical experience across education, computer operations, digital services, sales and customer relations. I enjoy learning new technologies and applying my skills to solve real-world problems. My interests include web development, software solutions, graphic design, video editing and cybersecurity.</p>
+</div></section>
+
+<section id="skills"><div class="container">
+<div class="section-head"><div class="eyebrow">02 / Capabilities</div><h2>Skills & services</h2><p>A blend of technical, creative and people-focused skills.</p></div>
+<div class="skills">
+<div class="skill"><strong>Web & Software Development</strong><span>HTML, CSS, JavaScript, PHP, Laravel</span></div>
+<div class="skill"><strong>Databases & Tools</strong><span>MySQL, PostgreSQL, Git and GitHub</span></div>
+<div class="skill"><strong>Machine Learning</strong><span>Python, data preparation and prediction modelling</span></div>
+<div class="skill"><strong>Creative Design</strong><span>Graphic design and visual communication</span></div>
+<div class="skill"><strong>Digital Media</strong><span>Video editing and social media content</span></div>
+<div class="skill"><strong>Business & Customer Support</strong><span>Sales, marketing, POS services and customer relations</span></div>
+<div class="skill"><strong>Office Productivity</strong><span>Microsoft Word, Excel and PowerPoint</span></div>
+<div class="skill"><strong>IT & Education</strong><span>Computer operations, ICT support and teaching</span></div>
+<div class="skill"><strong>Professional Strengths</strong><span>Communication, teamwork, adaptability and problem-solving</span></div>
+</div>
+</div></section>
+
+<section id="projects"><div class="container">
+<div class="section-head"><div class="eyebrow">03 / Selected work</div><h2>Projects I've worked on</h2><p>A selection of academic and practical projects demonstrating my interest in building technology solutions.</p></div>
+<div class="grid">
+<article class="card"><h3>Beracah School Management System</h3><p>A web-based school portal concept supporting school information, admission applications, fee-payment workflows and student result access.</p><div class="tags"><span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">Database</span></div></article>
+<article class="card"><h3>Food Price Prediction Model</h3><p>A machine-learning project focused on predicting food prices in Northern Nigeria using historical commodity-price data.</p><div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Random Forest</span></div></article>
+<article class="card"><h3>Secure NACOS ADSU E-Voting System</h3><p>An electronic voting project designed to support a more organised and secure student election process.</p><div class="tags"><span class="tag">Web Development</span><span class="tag">Database</span></div></article>
+<article class="card"><h3>Agro-Business E-commerce Platform</h3><p>An e-commerce project exploring how digital platforms can connect agricultural products and customers.</p><div class="tags"><span class="tag">E-commerce</span><span class="tag">Web Development</span></div></article>
+<article class="card"><h3>Computer Science Information Management System</h3><p>An academic project focused on organising and managing departmental information digitally.</p><div class="tags"><span class="tag">Information Systems</span><span class="tag">Database</span></div></article>
+</div>
+<p class="note">Project descriptions are summaries. Add live demo links, screenshots and source-code links when available.</p>
+</div></section>
+
+<section id="experience"><div class="container">
+<div class="section-head"><div class="eyebrow">04 / Experience</div><h2>Professional experience</h2></div>
+<div class="timeline">
+<div class="role"><div class="date">2023 – 2026</div><h3>Class Teacher – Computer Studies</h3><p>Beracah Nursery, Primary and Secondary School · Nwuhwa, Donga LGA, Taraba State</p></div>
+<div class="role"><div class="date">2022 – 2025</div><h3>Computer Operator</h3><p>Fenten Destiny Computer Center · Takum, Taraba State</p></div>
+<div class="role"><div class="date">2021 – 2024</div><h3>Acting / Temporary Manager – Customer & Digital Services</h3><p>Glo Office · Takum, Taraba State</p></div>
+<div class="role"><div class="date">24 March – 13 September 2025</div><h3>SIWES Trainee – CBT Centre</h3><p>Taraba State College of Health Technology · Takum</p></div>
+</div>
+</div></section>
+
+<section id="education"><div class="container">
+<div class="section-head"><div class="eyebrow">05 / Education</div><h2>Education & training</h2></div>
+<div class="grid">
+<div class="card"><h3>B.Sc. Computer Science</h3><p>Adamawa State University, Mubi · 2026</p></div>
+<div class="card"><h3>Senior Secondary Education</h3><p>Government Day Secondary School, Bete · 2018</p></div>
+<div class="card"><h3>Primary Education</h3><p>Wisdom Model Nursery and Primary School, Abinsi · 2014</p></div>
+<div class="card"><h3>SIWES Training</h3><p>Taraba State College of Health Technology CBT Centre · 6 months, 2025</p></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="container">
+<div class="section-head"><div class="eyebrow">06 / Contact</div><h2>Let's connect.</h2></div>
+<div class="contact-box"><h3>Have an opportunity or a project in mind?</h3><p>I welcome conversations about employment, internships, freelance projects and professional collaborations.</p>
+<div class="contact-links"><a class="btn primary" href="mailto:richbevy94@gmail.com">Email me</a><a class="btn" href="https://wa.me/2348106700347" target="_blank" rel="noopener">WhatsApp me</a><a class="btn" href="https://github.com/Billionsanze" target="_blank" rel="noopener">GitHub profile</a><a class="btn" href="https://www.facebook.com/search/top?q=Bwanasom%20Richard%20Markus" target="_blank" rel="noopener">Find me on Facebook</a></div>
+<div class="contact-detail"><span>Email: <a href="mailto:richbevy94@gmail.com">richbevy94@gmail.com</a></span><span>Phone: <a href="tel:+2348106700347">+234 810 670 0347</a></span></div>
+<p class="social-note">Facebook name: Bwanasom Richard Markus</p>
+</div>
+</div></section>
+</main>
+<footer><div class="container foot"><span>© <span id="year"></span> Richard Markus Bwanasom</span><span>Built with purpose · BWANA-TECH</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menuBtn'), nav=document.getElementById('navLinks');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+</script>
+</body></html>
